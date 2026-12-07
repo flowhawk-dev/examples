@@ -1,0 +1,2 @@
+flowhawk-sdk>=0.2.1
+flask>=3.0

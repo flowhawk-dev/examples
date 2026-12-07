@@ -1,0 +1,13 @@
+node_modules/
+dist/
+target/
+vendor/
+.bundle/
+.venv/
+__pycache__/
+agent/
+bin/
+obj/
+out/
+.env
+Gemfile.lock

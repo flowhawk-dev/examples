@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flowhawk example shop</title>
+    <style>
+      body { font: 16px/1.5 system-ui, sans-serif; max-width: 36rem; margin: 3rem auto; padding: 0 1rem; }
+      button { font: inherit; margin: 0.25rem 0.5rem 0.25rem 0; padding: 0.4rem 0.9rem; }
+      pre { background: #f4f4f5; padding: 0.75rem; overflow-x: auto; }
+    </style>
+  </head>
+  <body>
+    <h1>Example shop</h1>
+    <p>Each button sends something to Flowhawk: a request traced into the backend, a failed checkout, or a browser error.</p>
+    <button id="products">Load products</button>
+    <button id="checkout">Check out</button>
+    <button id="declined">Check out with a declined card</button>
+    <button id="crash">Throw a browser error</button>
+    <pre id="out">Nothing yet.</pre>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

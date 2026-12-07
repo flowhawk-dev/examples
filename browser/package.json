@@ -1,0 +1,17 @@
+{
+  "name": "flowhawk-example-browser",
+  "private": true,
+  "type": "module",
+  "description": "A shop page that sends page loads, clicks, errors and session replays to Flowhawk with @flowhawk/browser",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@flowhawk/browser": "^0.2.0"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0"
+  }
+}

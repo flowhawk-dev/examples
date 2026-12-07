@@ -1,0 +1,13 @@
+{
+  "name": "flowhawk-example-node",
+  "private": true,
+  "description": "A small Express shop that sends traces, logs and errors to Flowhawk with @flowhawk/sdk-node",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@flowhawk/sdk-node": "^0.1.2",
+    "express": "^5.1.0"
+  }
+}
